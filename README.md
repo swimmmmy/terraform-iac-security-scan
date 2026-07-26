@@ -163,15 +163,4 @@ variable "db_password" {
 }
 ```
  
-## 6. 파일 구성
- 
-```
-.
-├── README.md                          # 이 파일
-├── scan-results-before-after.png      # 스캔 결과 캡처 (고치기 전/후)
-└── homework/
-    └── fixed/
-        ├── main.tf                    # 수정한 Terraform 코드
-        └── variables.tf               # db_password 변수 선언
-```
- 
+
